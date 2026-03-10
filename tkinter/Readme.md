@@ -1,0 +1,1 @@
+A simple calculator application developed using Python and Tkinter. The project demonstrates GUI development in Python and supports basic arithmetic operations like addition, subtraction, multiplication, and division.
